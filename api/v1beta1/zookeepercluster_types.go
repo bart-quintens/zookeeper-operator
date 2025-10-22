@@ -468,6 +468,8 @@ type PodPolicy struct {
 	// More info: https://kubernetes.io/docs/tasks/configure-pod-container/security-context
 	SecurityContext *v1.PodSecurityContext `json:"securityContext,omitempty"`
 
+	PriorityClassName *v1.PriorityClassName `json:"priorityClassName,omitempty"`
+
 	// +kubebuilder:validation:Minimum=0
 	// TerminationGracePeriodSeconds is the amount of time that kubernetes will
 	// give for a pod instance to shutdown normally.
